@@ -1,0 +1,1754 @@
+{
+  "allergens": [
+    "Wheat",
+    "Soy/Soybeans",
+    "Dairy",
+    "Tree Nuts",
+    "Peanuts",
+    "Shellfish",
+    "Fish",
+    "Eggs",
+    "Sesame",
+    "Allium",
+    "Gluten",
+    "Nightshade"
+  ],
+  "items": [
+    {
+      "category": "DIPS & SPREADS",
+      "item": "Black Bean Hummus",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "DIPS & SPREADS",
+      "item": "Tzatziki",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "DIPS & SPREADS",
+      "item": "Chilled Mediterranean Spinach Dip",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Street Corn",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Crispy Brussels Sprouts",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Nightshade": {
+          "present": false
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Jamon Serrano Croquetas",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Brick Oven Roasted Sweet Potatoes",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Chilled Chili Udon Noodles",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Marinated Cucumbers",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "SNACKS & VEGGIES",
+      "item": "Mandarin Orange Salad",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Cuban Sliders",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Pibli Style Cauliflower Tacos",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Baja Fish Tacos",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Guajillo-Roasted Mushroom Tacos",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Chicken Chorizo Sliders",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "TACOS & SLIDERS",
+      "item": "Duck Confit Sliders",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Dynamite Shrimp",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Butter Chicken Tikka Masala",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Garlic-Maple Chicken Wings",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Smoked Thai Spare Ribs",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Jerk Chicken Skewers",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Sesame Steak Skewers",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Spiced Alligator Bites",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": false
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Cajun Chicken Egg Rolls",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Fish": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cannot"
+        }
+      }
+    },
+    {
+      "category": "MEATS & SEAFOOD",
+      "item": "Duck Confit Salad",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cross"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Pepperoni Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": false
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Cubano Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Street Corn Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": false
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Cajun Chicken Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Sausage & Peppers Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Tex Mex Taco Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "BRICK OVEN THIN CRUST PIZZA",
+      "item": "Mushroom Pizza",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "modifiable"
+        }
+      }
+    },
+    {
+      "category": "SWEETS",
+      "item": "Triple Chocolate Cake Pops",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": false
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": false
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": false
+        }
+      }
+    },
+    {
+      "category": "SWEETS",
+      "item": "Warm Guava Bread Pudding",
+      "allergens": {
+        "Wheat": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": false
+        },
+        "Gluten": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Nightshade": {
+          "present": false
+        }
+      }
+    },
+    {
+      "category": "SWEETS",
+      "item": "Coconut Mango Parfait",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": false
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": false
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": false
+        }
+      }
+    },
+    {
+      "category": "SWEETS",
+      "item": "Flourless Chocolate Cake",
+      "allergens": {
+        "Wheat": {
+          "present": false
+        },
+        "Soy/Soybeans": {
+          "present": false
+        },
+        "Dairy": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Tree Nuts": {
+          "present": true,
+          "reason": "modifiable"
+        },
+        "Peanuts": {
+          "present": false
+        },
+        "Shellfish": {
+          "present": false
+        },
+        "Fish": {
+          "present": false
+        },
+        "Eggs": {
+          "present": true,
+          "reason": "cannot"
+        },
+        "Sesame": {
+          "present": false
+        },
+        "Allium": {
+          "present": false
+        },
+        "Gluten": {
+          "present": false
+        },
+        "Nightshade": {
+          "present": true,
+          "reason": "cross"
+        }
+      }
+    }
+  ]
+}

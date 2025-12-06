@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafe Tu Tu Tango • Allergen Guide</title>
+    <meta name="theme-color" content="#311b4f"/>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="./data/menu_allergens.json" as="fetch" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header" role="banner">
+      <div class="inner container">
+        <div class="brand" aria-label="Brand">
+          <span class="logo-dot"></span>
+          <span class="brand-name">Cafe Tu Tu Tango</span>
+          <span class="brand-sub">Allergen Guide</span>
+        </div>
+        <div id="searchWrap" class="search" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.49 21.49 20 15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input id="search" class="focus-ring" placeholder="Search items…" aria-label="Search menu items" autocomplete="off" />
+        </div>
+      </div>
+      <div class="allergen-bar container" role="toolbar" aria-label="Allergen filters">
+        <div id="allergenButtons" class="pill-wrap"></div>
+      </div>
+    </header>
+
+    <main class="content container" id="app" role="main"></main>
+
+    <footer class="footer">© <span id="year"></span> Cafe Tu Tu Tango • Allergen info subject to change.</footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
